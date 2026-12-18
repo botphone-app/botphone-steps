@@ -1,0 +1,14 @@
+[project]
+name = "botphone-steps"
+version = "0.1.0"
+description = "Bot Phone shortcut step format, static safety gate and sandboxed runner"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "Apache-2.0" }
+
+[project.optional-dependencies]
+exif = ["piexif"]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
