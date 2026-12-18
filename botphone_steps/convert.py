@@ -3,7 +3,7 @@
 Input: the step list a bot submits (the connector commands that worked, botphone_steps/steplist.py). Output: a
 deterministic draft: shortcut.json, screens.json, steps.py (only ctx.phone driver calls through the botphone_task
 helpers, every screen change waited for with wait_focus / Stuck) and a plain-language plan for the person to approve.
-There is no recording: the CP never drafts from what a bot did live.
+There is no recording: the host never drafts from what a bot did live.
 """
 from __future__ import annotations
 

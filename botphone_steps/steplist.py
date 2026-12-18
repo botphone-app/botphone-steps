@@ -2759,7 +2759,7 @@ def compile_list(norm: dict, name: str, title: str, meta: dict) -> dict:
                     "ids": dict(sorted(ids.items())), "files": dict(sorted(folders.items()))}
     rdays = {s0["as"]: s0.get("relative_days", "skip") for s0 in walk(norm["steps"])
              if s0["do"] == "for_each" and s0.get("date") and s0.get("as")}
-    if rdays:  # the parent dates each loop's rows this way (selfserve.py day); left out (older lists): "newer"
+    if rdays:  # the parent dates each loop's rows this way; left out (older lists): "newer"
         screens_json["relative_days"] = dict(sorted(rdays.items()))
     if dz:
         screens_json["dismiss"] = [list(x) for x in dz]

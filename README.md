@@ -1,7 +1,7 @@
 # Bot Phone steps
 
 The shortcut step format, the static safety gate and the sandboxed runner of [Bot Phone](https://botphone.app), as a
-standalone Python package (`botphone_steps`, standard library only).
+standalone Python package (`botphone_steps`, standard library only; `piexif` is an optional extra for writing EXIF dates).
 
 A *shortcut* is what a bot saves so Bot Phone can repeat a job on a person's phone for them: a **step list** (JSON)
 that is compiled into a small `steps.py`, checked by a **static gate**, and run in a **locked-down child process** that

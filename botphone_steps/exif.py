@@ -9,7 +9,7 @@ sort them by download time. We write the post's date the same way an exiftool st
     Exif  DateTimeDigitized (CreateDate) same
     Exif  OffsetTime / OffsetTimeOriginal / OffsetTimeDigitized   "+08:00"
 
-Library: piexif (pure Python, MIT, pinned in platform/deploy/requirements.txt); no exiftool in the CP image.
+Library: piexif (pure Python, MIT, an optional extra); no exiftool is needed.
 Only JPEG is written. Anything else is left untouched and the caller records exif_written=false in the manifest
 (PNG/HEIC/video would need their own metadata format).
 """
